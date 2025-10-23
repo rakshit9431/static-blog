@@ -1,0 +1,14 @@
+{
+  "media": {
+    "root": "public/images",
+    "public": "public/"
+  },
+  "content": {
+    "root": "posts"
+  },
+  "themeConfig": [
+    ".sitepins/config.json"
+  ],
+  "arrangement": [],
+  "showCommitModal": true
+}
